@@ -54,3 +54,11 @@ streamlit run app.py
 ├── Model_Training.py          # Data loading, feature engineering, model training, app
 └── README.md
 ```
+Update 1.1
+- we added clustering for Fighting Style in 2 Cluster (Striker,Grappler)
+Result:
+The Model Accuracy slightly drop by 0.7% in A conclusion of both fighting style isnt making a noticeable Difrences in Model Accuracy
+we Also find that Data wer fully contain the Fighter whole statistic (All in Fight data only Recorded on UFC)
+
+
+
